@@ -88,7 +88,7 @@ If I click the ROC curve, it sets the threshold, and the confusion matrix and th
 
 Hi, I'm Nikolas Platon. In the explorer I can click any dot to pick a real test patient. Here is each model's predicted chance of readmission for this patient, and whether it was right.
 
-*Click the "Open in Try a patient" button. Point at the sliders and the three prediction boxes.*
+*Click the Open in "Try a patient" button. Point at the sliders and the three prediction boxes.*
 
 This sends the patient to the Try a patient tab, where I can change the days, lab tests, procedures, medications and diagnoses myself.
 
