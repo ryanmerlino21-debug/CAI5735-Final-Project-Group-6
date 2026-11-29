@@ -60,7 +60,7 @@ It also shows the ROC curve with the AUROC. All three AUROC values are about 0.5
 
 *Scroll to "Comparison table" and point at the accuracy, sensitivity, specificity and AUROC columns.*
 
-The random forest scored highest, so we chose it, but the three models are very close.
+In the comparison table, the random forest had the highest AUROC at 0.59, but only barely. Logistic regression was 0.587 and the decision tree was 0.586. That's basically a tie. We went with the random forest, but any of the three would give about the same result.
 
 *Click "Analysis: Threshold" in the left menu. At the top, make sure the Model box says "Random forest". Click the "Default 0.50" button and point at the "In plain terms" box.*
 
@@ -68,7 +68,7 @@ The Threshold tab shows how the cutoff changes the results. At 0.50 the random f
 
 *Click the "Our choice 0.40" button and point at the "In plain terms" box again.*
 
-At 0.40 it catches about 66 percent, but it also flags more patients who did not come back. We chose 0.40 because missing a patient who comes back is worse than making an extra follow up call.
+At 0.40 it catches about 66 percent, but it also flags more patients who did not come back. We chose 0.40 because missing a patient who comes back is worse than making an extra follow up call. A follow up call can catch problems early, like a missed medication or a worsening symptom, before the patient ends up back in the hospital.
 
 *Click "Interactive explorer" in the left menu. In the box "Filter the patients", find the "Diagnoses (count per stay)" chart and click the tall "9-9" bar, then the "8-8" bar next to it. Point at the numbers across the top.*
 
