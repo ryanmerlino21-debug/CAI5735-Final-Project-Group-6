@@ -60,23 +60,23 @@ It also shows the ROC curve with the AUROC. All three AUROC values are about 0.5
 
 *Scroll to "Comparison table" and point at the accuracy, sensitivity, specificity and AUROC columns.*
 
-In the comparison table, the random forest had the highest AUROC at 0.59, but only barely. Logistic regression was 0.587 and the decision tree was 0.586. That's basically a tie. We went with the random forest, but any of the three would give about the same result.
+Scrolling to our comparison table, the random forest had the highest AUROC at 0.59, but only barely. Logistic regression was 0.587 and the decision tree was 0.586. That's basically a tie. We went with the random forest, but any of the three would give about the same result.
 
 *Click "Analysis: Threshold" in the left menu. At the top, make sure the Model box says "Random forest". Click the "Default 0.50" button and point at the "In plain terms" box.*
 
-The Threshold tab shows how the cutoff changes the results. At 0.50 the random forest only catches about 21 percent of readmissions.
+Now let's toggle to the Threshold tab, which shows how the cutoff changes the results. Imagine 100 patients leaving the hospital. About 40 of them will really come back. At the default cutoff of 0.50, the random forest only catches 9 of those 40 and misses 31.
 
 *Click the "Our choice 0.40" button and point at the "In plain terms" box again.*
 
-At 0.40 it catches about 66 percent, but it also flags more patients who did not come back. We chose 0.40 because missing a patient who comes back is worse than making an extra follow up call. A follow up call can catch problems early, like a missed medication or a worsening symptom, before the patient ends up back in the hospital.
+When we lower the cutoff to 0.40, it catches 26 of those 40 and misses only 14. The trade-off is more false alarms: it flags 57 patients, and 31 of them would not have come back. We chose 0.40 because missing a patient who comes back is worse than making an extra follow up call. A follow up call can catch problems early, like a missed medication or a worsening symptom, before the patient ends up back in the hospital.
 
 *Click "Interactive explorer" in the left menu. In the box "Filter the patients", find the "Diagnoses (count per stay)" chart and click the tall "9-9" bar, then the "8-8" bar next to it. Point at the numbers across the top.*
 
-Our last tab is the Interactive explorer, where every chart is linked. Here I keep only patients with many diagnoses, and every chart updates to just those patients.
+Next is the Interactive explorer, where every graph and table is linked. Here I keep only patients with many diagnoses, and everything updates to show just those patients.
 
 *In "ROC curve", click a point in the middle of the curve. Point at the confusion matrix just to the left of it.*
 
-If I click the ROC curve, it sets the threshold, and the confusion matrix and the numbers change too. Now Nikolas will pick a patient and share our results.
+If I click the ROC curve, it sets the threshold, and the confusion matrix and the numbers update too. Now Niko will pick a patient and share our results.
 
 ---
 
